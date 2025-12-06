@@ -1,85 +1,42 @@
-# 🏥 Stroke Prediction Analysis — Exploratory Data Analysis (EDA)
-
-![R](https://img.shields.io/badge/Language-R-blue?style=flat-square)
-![Dataset](https://img.shields.io/badge/Dataset-Kaggle-green?style=flat-square)
-![Status](https://img.shields.io/badge/Project-Completed-success?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)
-![Stars](https://img.shields.io/github/stars/your-username/your-repo-name?style=flat-square)
-![Forks](https://img.shields.io/github/forks/your-username/your-repo-name?style=flat-square)
-
-A complete Exploratory Data Analysis (EDA) and Data Cleaning pipeline on the **Healthcare Stroke Dataset**, focusing on identifying risk factors and preparing the dataset for machine learning models.
-
----
-
-# 📑 Table of Contents
-- [🎓 Course Information](#-course-information)
-- [👥 Team Members](#-team-members)
-- [📌 Project Overview](#-project-overview)
-- [📂 Dataset Details](#-dataset-details)
-- [🧹 Data Cleaning & Preprocessing](#-data-cleaning--preprocessing)
-- [📊 Exploratory Visual Analysis](#-exploratory-visual-analysis)
-- [🛠 Tech Stack & Requirements](#-tech-stack--requirements)
-- [▶️ How to Run the Project](#️-how-to-run-the-project)
-- [📁 Outputs Included](#-outputs-included)
-- [🧠 Key Findings](#-key-findings)
-- [📚 Reference](#-reference)
-
----
-
-## 🎓 Course Information
-
-**Institution:** American International University-Bangladesh (AIUB)  
-**Department:** Computer Science  
-**Faculty:** Faculty of Science & Technology (FST)   
-**Supervisor:** *Dr. Ashraf Uddin*
-
----
-
-## 👥 Team Members
-
-| SL# | Student Name            | Student ID  |
-|:---:|--------------------------|-------------|
-| 1   | **Md. Abdulla Al Hasib** | 22-47986-2 |
-| 2   | Samira Islam             | 22-48004-2 |
-| 3   | Israt Ara Oishe          | 22-48165-2 |
-
----
+# Stroke Prediction Analysis - Exploratory Data Analysis (EDA)
 
 ## 📌 Project Overview
+This project performs a comprehensive **Exploratory Data Analysis (EDA)** and data cleaning process on the **Healthcare Stroke Dataset**. The primary objective is to prepare the data for binary classification tasks—specifically, predicting whether a patient is likely to suffer a stroke based on various health and lifestyle parameters.
 
-This project performs a **complete EDA workflow** on a stroke prediction dataset to:
+The analysis identifies key risk factors such as age, BMI, and glucose levels, and addresses data quality issues like missing values and outliers.
 
-- Clean and preprocess raw clinical data  
-- Handle missing values & outliers  
-- Transform categorical variables  
-- Explore patterns using visual analytics  
-- Identify key risk factors such as age, BMI, smoking habits, and glucose levels  
+## 🎓 Course Information
+* **Institution:** American International University-Bangladesh (AIUB)
+* **Department:** Computer Science (Faculty of Science & Technology)
+* **Supervisor:** Dr. Ashraf Uddin
 
-The final dataset becomes suitable for training **binary classification ML models**.
-
----
-
-## 📂 Dataset Details
-
-**Source:** Kaggle — Stroke Prediction Dataset  
-**URL:** https://www.kaggle.com/datasets/fedesoriano/stroke-prediction-dataset  
-**Samples:** 5,110  
-**Features:** 12 (11 inputs + 1 output)
-
-### 🔑 Feature Categories
-
-| Category        | Features |
-|----------------|----------|
-| **Demographic** | gender, age, ever_married, work_type, Residence_type |
-| **Physiological** | hypertension, heart_disease, avg_glucose_level, bmi |
-| **Lifestyle** | smoking_status |
-| **Identifier (Dropped)** | id |
+### 👥 Team Members
+| SL# | Student Name | Student ID |
+|:---:|:---|:---|
+| 1. | **Md. Abdulla Al Hasib** | 22-47986-2 |
+| 2. | Samira Islam | 22-48004-2 |
+| 3. | Israt Ara Oishe | 22-48165-2 |
 
 ---
 
-## 🧹 Data Cleaning & Preprocessing
+## 📂 Dataset
+* **Source:** [Kaggle - Stroke Prediction Dataset](https://www.kaggle.com/datasets/fedesoriano/stroke-prediction-dataset)
+* **Dimensions:** 5,110 Observations, 12 Variables.
+* **Target Variable:** `stroke` (0 = No, 1 = Yes).
 
-### ✔ Tasks Completed
-- Converted invalid `"N/A"` text in BMI column  
-- **Median Imputation** → numeric missing values  
-- **Mode Imputation** → catego
+### Key Variables
+* **Demographic:** `gender`, `age`, `ever_married`, `work_type`, `Residence_type`.
+* **Physiological:** `hypertension`, `heart_disease`, `avg_glucose_level`, `bmi`.
+* **Lifestyle:** `smoking_status`.
+
+---
+
+## 🛠️ Tech Stack & Prerequisites
+The analysis is performed using **R**. Ensure you have the following libraries installed:
+
+```r
+install.packages("dplyr")     # Data manipulation
+install.packages("readr")     # Data loading
+install.packages("tidyr")     # Data cleaning
+install.packages("ggplot2")   # Visualization
+install.packages("corrplot")  # Correlation heatmaps
